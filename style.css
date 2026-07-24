@@ -1,0 +1,209 @@
+/* گوگل فونٹس کا استعمال */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contetn {
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Header Styling */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h3 {
+    font-size: 2rem;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Clock and Date */
+.clock, .date {
+    text-align: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.clock span {
+    font-weight: 600;
+    color: #e67e22;
+}
+
+/* Grid Layout for Cards */
+.contetn {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 20px;
+}
+
+/* Common Card Styling */
+.first-card, .second-card, .third-card, .four-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-top: 5px solid #3498db;
+    transition: transform 0.3s ease;
+}
+
+.first-card:hover, .second-card:hover, .third-card:hover, .four-card:hover {
+    transform: translateY(-5px);
+}
+
+h4 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Input & Button Styling */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3498db;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px 5px 5px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button#Randomize { background-color: #e67e22; }
+button#Randomize:hover { background-color: #d35400; }
+
+button#plus { background-color: #27ae60; }
+button#miniz { background-color: #c0392b; }
+
+/* List Styling */
+ul {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Results Span */
+span[id*="result"] {
+    display: block;
+    margin-top: 15px
+}
+/* --- Fourth Card (Tasks & Counter) Specific Styling --- */
+
+.four-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 350px; /* کارڈ کی ایک مخصوص اونچائی */
+    position: relative;
+}
+
+/* 1. Add Task Section (Input and Button side by side) */
+.task-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.four-card input[type="text"] {
+    flex: 2; /* ان پٹ کو زیادہ جگہ ملے */
+    margin: 0; 
+}
+
+.four-card #Add-task {
+    flex: 1; /* بٹن چھوٹا رہے */
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* 2. Counter Section (+ and - with Result in center) */
+.counter-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.four-card #plus, .four-card #miniz {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* Result Area in middle of + and - */
+#result-counter {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    min-width: 50px;
+    text-align: center;
+}
+
+/* 3. Description/Text at the very bottom */
+.card-footer-text {
+    margin-top: auto; /* اسے بالکل نیچے دھکیل دے گا */
+    font-size: 11px;
+    color: #888;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+/* List items styling */
+.four-card ul {
+    margin-bottom: 15px;
+    max-height: 120px;
+    overflow-y: auto; /* اگر لسٹ لمبی ہو جائے */
+}
